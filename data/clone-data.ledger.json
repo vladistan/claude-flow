@@ -1712,8 +1712,69 @@
         "agentdb": 5560202,
         "agentic-flow": 3785563
       }
+    },
+    {
+      "id": "2026-12-27T06:28:19.692Z-919be849",
+      "captured_at": "2026-12-27T06:28:19.692Z",
+      "vector": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "totals": {
+        "clones": 0,
+        "uniques": 0
+      },
+      "repos": {
+        "ruvnet/ruflo": {
+          "count": 0,
+          "uniques": 0,
+          "days": [],
+          "error": "fetch-failed"
+        },
+        "ruvnet/agentdb": {
+          "count": 0,
+          "uniques": 0,
+          "days": [],
+          "error": "fetch-failed"
+        },
+        "ruvnet/agentic-flow": {
+          "count": 0,
+          "uniques": 0,
+          "days": [],
+          "error": "fetch-failed"
+        },
+        "ruvnet/ruvector": {
+          "count": 0,
+          "uniques": 0,
+          "days": [],
+          "error": "fetch-failed"
+        },
+        "ruvnet/ruv-FANN": {
+          "count": 0,
+          "uniques": 0,
+          "days": [],
+          "error": "fetch-failed"
+        }
+      },
+      "npm_headline_total": 18617808,
+      "npm": {
+        "claude-flow": 1032503,
+        "ruflo": 2357252,
+        "@claude-flow/cli": 3025579,
+        "@claude-flow/memory": 2590380,
+        "agentdb": 5702409,
+        "agentic-flow": 3909685
+      }
     }
   ],
-  "updated_at": "2026-12-14T06:49:11.724Z",
-  "snapshot_count": 22
+  "updated_at": "2026-12-27T06:28:19.692Z",
+  "snapshot_count": 23
 }
